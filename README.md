@@ -4,6 +4,15 @@
 
 吉卜力清新画风的横版闯关游戏。**八卦八关 + 两场首领战 + 倒置逃亡 + 多结局**，纯前端实现，无需安装、无需联网。
 
+## 预览
+
+![游戏画面预览](docs/preview.gif)
+
+| 标题画面 | 游玩画面 |
+| --- | --- |
+| ![画面](docs/screenshot-1.webp) | ![画面](docs/screenshot-2.webp) |
+
+
 ## 怎么运行
 
 双击 `index.html`，用 Edge / Chrome 打开即可。

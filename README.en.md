@@ -4,6 +4,15 @@
 
 A Ghibli-inspired side-scrolling platformer. **Eight bagua-themed stages, two boss fights, an inverted escape sequence and multiple endings** — all in pure front-end code. No install, no network required.
 
+## Preview
+
+![游戏画面预览](docs/preview.gif)
+
+| Title screen | Gameplay |
+| --- | --- |
+| ![画面](docs/screenshot-1.webp) | ![画面](docs/screenshot-2.webp) |
+
+
 ## How to Run
 
 Double-click `index.html` and open it in Edge or Chrome.
